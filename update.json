@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/lysqbntood3-collab/pipi-price-checker/releases/download/v1.5.1/pipi-price-checker.zip",
-  "sha256": "30f6716e694089123121cc0cff090acf74e07ed95ddb48c84c4ae8c23418d196",
-  "size": 107633687,
-  "notes": "1.5.1：皮皮坐姿圖示、一鍵自動更新（更新來源已預設，不用貼網址）、暫停音樂語音修復、可愛對話泡泡。這次需手動換最後一次，之後按檢查更新即可。"
+  "version": "1.5.2",
+  "url": "https://github.com/lysqbntood3-collab/pipi-price-checker/releases/download/v1.5.2/pipi-price-checker.zip",
+  "sha256": "c9318180c8bda117c013b37270c05b20aa2b51ff88493fb5d8c4fc96f4ea7fee",
+  "size": 107633830,
+  "notes": "1.5.2：廣告中說播放音樂會跳過廣告繼續放歌，撥放音樂也聽得懂，廣告中暫停/播放正確反應。"
 }
